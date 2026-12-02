@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "me.rerere.hugeicons"
+    namespace = "dev.ultron.hugeicons"
     compileSdk = 36
 
     defaultConfig {
@@ -52,7 +52,7 @@ dependencies {
 publishing {
     publications {
         create<MavenPublication>("release") {
-            groupId = "me.rerere.hugeicons"
+            groupId = "dev.ultron.hugeicons"
             artifactId = "hugeicons"
             version = "1.0"
 

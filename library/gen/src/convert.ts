@@ -372,7 +372,7 @@ export function svgToCompose(iconName: string, svgContent: string): string {
 
     const groupImport = context.usesGroup ? '\nimport androidx.compose.ui.graphics.vector.group' : '';
     const autoMirror = autoMirroredIcons.has(composeName) ? ',\n            autoMirror = true' : '';
-    return `package me.rerere.hugeicons.stroke
+    return `package dev.ultron.hugeicons.stroke
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathFillType
@@ -382,7 +382,7 @@ import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.vector.ImageVector${groupImport}
 import androidx.compose.ui.graphics.vector.path
 import androidx.compose.ui.unit.dp
-import me.rerere.hugeicons.HugeIcons
+import dev.ultron.hugeicons.HugeIcons
 
 val HugeIcons.${composeName}: ImageVector
     get() {

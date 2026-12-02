@@ -101,7 +101,7 @@ async function main() {
 
         // 2. 创建输出目录（相对于项目根目录）
         const projectRoot = resolve(__dirname, '../../../');
-        const outputDir = join(projectRoot, 'library/src/main/java/me/rerere/hugeicons/stroke');
+        const outputDir = join(projectRoot, 'library/src/main/java/dev/ultron/hugeicons/stroke');
         await mkdir(outputDir, { recursive: true });
         console.log(`输出目录: ${outputDir}\n`);
 

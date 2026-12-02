@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-This Kotlin/Android Gradle project has two modules. `library/` contains the published Compose library; `HugeIcons.kt` is its marker object and generated icons live under `library/src/main/java/me/rerere/hugeicons/stroke/`. `app/` previews icons for manual checks. Tests use each module's `src/test/java/` and `src/androidTest/java/` trees. Dependency versions are in `gradle/libs.versions.toml`; the Bun SVG converter is in `library/gen/`.
+This Kotlin/Android Gradle project has two modules. `library/` contains the published Compose library; `HugeIcons.kt` is its marker object and generated icons live under `library/src/main/java/dev/ultron/hugeicons/stroke/`. `app/` previews icons for manual checks. Tests use each module's `src/test/java/` and `src/androidTest/java/` trees. Dependency versions are in `gradle/libs.versions.toml`; the Bun SVG converter is in `library/gen/`.
 
 ## Build, Test, and Development Commands
 

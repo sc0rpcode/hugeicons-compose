@@ -19,7 +19,7 @@ dependencyResolutionManagement {
 
 Then add the dependency to your app-level `build.gradle.kts` or `libs.versions.toml` file:
 ```gradle
-implementation("com.github.rikkahub:hugeicons-compose:<<VERSION>>")
+implementation("com.github.sc0rpcode:hugeicons-compose:<<VERSION>>")
 ```
 
 ## Usage

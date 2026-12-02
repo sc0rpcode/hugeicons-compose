@@ -97,7 +97,7 @@ describe('RTL auto mirroring', () => {
     });
 
     test('only lists icons that exist in the generated sources', () => {
-        const strokeDir = join(import.meta.dir, '../../src/main/java/me/rerere/hugeicons/stroke');
+        const strokeDir = join(import.meta.dir, '../../src/main/java/dev/ultron/hugeicons/stroke');
         const missing = [...autoMirroredIcons].filter(name => !existsSync(join(strokeDir, `${name}.kt`)));
         expect(missing).toEqual([]);
     });

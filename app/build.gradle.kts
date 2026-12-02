@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "me.rerere.hugeicons_compose"
+    namespace = "dev.ultron.hugeicons_compose"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "me.rerere.hugeicons_compose"
+        applicationId = "dev.ultron.hugeicons_compose"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
